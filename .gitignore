@@ -1,0 +1,10 @@
+/config4
+/config6
+/config7
+/slurm_logs
+/tmp
+/__pycache__
+/config4.tar.gz
+/config6.tar.gz
+/config7.tar.gz
+/slurm_logs.tar.gz
