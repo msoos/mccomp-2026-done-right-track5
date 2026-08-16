@@ -1,0 +1,193 @@
+track,solver,num_solved,cpu_time
+track5B-amc,d4,1,0.04542
+track5B-amc,d4,2,0.045548
+track5B-amc,d4,3,0.046056
+track5B-amc,d4,4,0.05537
+track5B-amc,d4,5,0.061222
+track5B-amc,d4,6,0.063528
+track5B-amc,d4,7,0.065759
+track5B-amc,d4,8,0.080705
+track5B-amc,d4,9,0.080814
+track5B-amc,d4,10,0.092094
+track5B-amc,d4,11,0.102889
+track5B-amc,d4,12,0.184335
+track5B-amc,d4,13,0.257645
+track5B-amc,d4,14,0.271113
+track5B-amc,d4,15,0.330174
+track5B-amc,d4,16,0.583049
+track5B-amc,d4,17,0.766143
+track5B-amc,d4,18,0.8153
+track5B-amc,d4,19,0.849366
+track5B-amc,d4,20,1.33726
+track5B-amc,d4,21,1.53869
+track5B-amc,d4,22,1.66625
+track5B-amc,d4,23,1.88985
+track5B-amc,d4,24,2.08517
+track5B-amc,d4,25,2.61394
+track5B-amc,d4,26,2.68125
+track5B-amc,d4,27,3.31008
+track5B-amc,d4,28,3.87335
+track5B-amc,d4,29,4.76613
+track5B-amc,d4,30,4.86331
+track5B-amc,d4,31,4.90022
+track5B-amc,d4,32,5.16113
+track5B-amc,d4,33,26.0682
+track5B-amc,d4,34,29.6592
+track5B-amc,d4,35,53.6543
+track5B-amc,d4,36,132.011
+track5B-amc,d4,37,137.622
+track5B-amc,d4,38,214.206
+track5B-amc,d4,39,313.31
+track5B-amc,d4,40,317.614
+track5B-amc,d4,41,343.323
+track5B-amc,d4,42,351.351
+track5B-amc,d4,43,690.515
+track5B-amc,d4,44,693.616
+track5B-amc,d4,45,697.075
+track5B-amc,d4,46,1489.53
+track5B-amc,d4,47,1532.56
+track5B-amc,d4,48,2082.85
+track5B-amc,d4,49,2998.91
+track5B-amc,mccomp-ganak-appmc-2026/approx,1,0.032976
+track5B-amc,mccomp-ganak-appmc-2026/approx,2,0.034281
+track5B-amc,mccomp-ganak-appmc-2026/approx,3,0.034982
+track5B-amc,mccomp-ganak-appmc-2026/approx,4,0.03566
+track5B-amc,mccomp-ganak-appmc-2026/approx,5,0.04815
+track5B-amc,mccomp-ganak-appmc-2026/approx,6,0.048414
+track5B-amc,mccomp-ganak-appmc-2026/approx,7,0.050847
+track5B-amc,mccomp-ganak-appmc-2026/approx,8,0.052804
+track5B-amc,mccomp-ganak-appmc-2026/approx,9,0.057258
+track5B-amc,mccomp-ganak-appmc-2026/approx,10,0.073217
+track5B-amc,mccomp-ganak-appmc-2026/approx,11,0.08258
+track5B-amc,mccomp-ganak-appmc-2026/approx,12,0.089298
+track5B-amc,mccomp-ganak-appmc-2026/approx,13,0.105654
+track5B-amc,mccomp-ganak-appmc-2026/approx,14,0.11992
+track5B-amc,mccomp-ganak-appmc-2026/approx,15,0.207876
+track5B-amc,mccomp-ganak-appmc-2026/approx,16,0.254772
+track5B-amc,mccomp-ganak-appmc-2026/approx,17,0.38184
+track5B-amc,mccomp-ganak-appmc-2026/approx,18,0.49198
+track5B-amc,mccomp-ganak-appmc-2026/approx,19,0.585786
+track5B-amc,mccomp-ganak-appmc-2026/approx,20,0.785122
+track5B-amc,mccomp-ganak-appmc-2026/approx,21,0.991437
+track5B-amc,mccomp-ganak-appmc-2026/approx,22,1.04916
+track5B-amc,mccomp-ganak-appmc-2026/approx,23,1.12376
+track5B-amc,mccomp-ganak-appmc-2026/approx,24,1.42507
+track5B-amc,mccomp-ganak-appmc-2026/approx,25,1.43271
+track5B-amc,mccomp-ganak-appmc-2026/approx,26,1.44335
+track5B-amc,mccomp-ganak-appmc-2026/approx,27,1.5973
+track5B-amc,mccomp-ganak-appmc-2026/approx,28,1.67693
+track5B-amc,mccomp-ganak-appmc-2026/approx,29,1.90614
+track5B-amc,mccomp-ganak-appmc-2026/approx,30,1.90738
+track5B-amc,mccomp-ganak-appmc-2026/approx,31,1.93284
+track5B-amc,mccomp-ganak-appmc-2026/approx,32,1.9783
+track5B-amc,mccomp-ganak-appmc-2026/approx,33,3.27628
+track5B-amc,mccomp-ganak-appmc-2026/approx,34,3.29813
+track5B-amc,mccomp-ganak-appmc-2026/approx,35,3.88893
+track5B-amc,mccomp-ganak-appmc-2026/approx,36,4.066
+track5B-amc,mccomp-ganak-appmc-2026/approx,37,5.06287
+track5B-amc,mccomp-ganak-appmc-2026/approx,38,6.54693
+track5B-amc,mccomp-ganak-appmc-2026/approx,39,39.5295
+track5B-amc,mccomp-ganak-appmc-2026/approx,40,89.8179
+track5B-amc,mccomp-ganak-appmc-2026/approx,41,97.8806
+track5B-amc,mccomp-ganak-appmc-2026/approx,42,120.493
+track5B-amc,mccomp-ganak-appmc-2026/approx,43,135.685
+track5B-amc,mccomp-ganak-appmc-2026/approx,44,179.607
+track5B-amc,mccomp-ganak-appmc-2026/approx,45,217.523
+track5B-amc,mccomp-ganak-appmc-2026/approx,46,695.515
+track5B-amc,mccomp-ganak-appmc-2026/approx,47,862.066
+track5B-amc,mccomp-ganak-appmc-2026/approx,48,1351.13
+track5B-amc,mccomp-ganak-appmc-2026/approx,49,2304.98
+track5B-amc,mccomp-ganak-appmc-2026/exact,1,0.033
+track5B-amc,mccomp-ganak-appmc-2026/exact,2,0.033916
+track5B-amc,mccomp-ganak-appmc-2026/exact,3,0.034076
+track5B-amc,mccomp-ganak-appmc-2026/exact,4,0.036271
+track5B-amc,mccomp-ganak-appmc-2026/exact,5,0.047105
+track5B-amc,mccomp-ganak-appmc-2026/exact,6,0.048525
+track5B-amc,mccomp-ganak-appmc-2026/exact,7,0.05233
+track5B-amc,mccomp-ganak-appmc-2026/exact,8,0.054464
+track5B-amc,mccomp-ganak-appmc-2026/exact,9,0.074013
+track5B-amc,mccomp-ganak-appmc-2026/exact,10,0.083142
+track5B-amc,mccomp-ganak-appmc-2026/exact,11,0.083926
+track5B-amc,mccomp-ganak-appmc-2026/exact,12,0.094389
+track5B-amc,mccomp-ganak-appmc-2026/exact,13,0.112218
+track5B-amc,mccomp-ganak-appmc-2026/exact,14,0.121921
+track5B-amc,mccomp-ganak-appmc-2026/exact,15,0.211235
+track5B-amc,mccomp-ganak-appmc-2026/exact,16,0.257157
+track5B-amc,mccomp-ganak-appmc-2026/exact,17,0.385411
+track5B-amc,mccomp-ganak-appmc-2026/exact,18,0.527687
+track5B-amc,mccomp-ganak-appmc-2026/exact,19,0.613
+track5B-amc,mccomp-ganak-appmc-2026/exact,20,1.04549
+track5B-amc,mccomp-ganak-appmc-2026/exact,21,1.13414
+track5B-amc,mccomp-ganak-appmc-2026/exact,22,1.18787
+track5B-amc,mccomp-ganak-appmc-2026/exact,23,1.52839
+track5B-amc,mccomp-ganak-appmc-2026/exact,24,1.56209
+track5B-amc,mccomp-ganak-appmc-2026/exact,25,1.56718
+track5B-amc,mccomp-ganak-appmc-2026/exact,26,1.75865
+track5B-amc,mccomp-ganak-appmc-2026/exact,27,1.93895
+track5B-amc,mccomp-ganak-appmc-2026/exact,28,2.11748
+track5B-amc,mccomp-ganak-appmc-2026/exact,29,2.66126
+track5B-amc,mccomp-ganak-appmc-2026/exact,30,3.47078
+track5B-amc,mccomp-ganak-appmc-2026/exact,31,3.59721
+track5B-amc,mccomp-ganak-appmc-2026/exact,32,3.96123
+track5B-amc,mccomp-ganak-appmc-2026/exact,33,5.34098
+track5B-amc,mccomp-ganak-appmc-2026/exact,34,6.90068
+track5B-amc,mccomp-ganak-appmc-2026/exact,35,7.75979
+track5B-amc,mccomp-ganak-appmc-2026/exact,36,10.8155
+track5B-amc,mccomp-ganak-appmc-2026/exact,37,12.8088
+track5B-amc,mccomp-ganak-appmc-2026/exact,38,52.7035
+track5B-amc,mccomp-ganak-appmc-2026/exact,39,63.9424
+track5B-amc,mccomp-ganak-appmc-2026/exact,40,103.217
+track5B-amc,mccomp-ganak-appmc-2026/exact,41,684.784
+track5B-amc,mccomp-ganak-appmc-2026/exact,42,932.502
+track5B-amc,mccomp-ganak-appmc-2026/exact,43,1564.32
+track5B-amc,mccomp-ganak-appmc-2026/exact,44,3209.8
+track5B-amc,Virtual Best,1,0.032976
+track5B-amc,Virtual Best,2,0.033
+track5B-amc,Virtual Best,3,0.034076
+track5B-amc,Virtual Best,4,0.03566
+track5B-amc,Virtual Best,5,0.047105
+track5B-amc,Virtual Best,6,0.048414
+track5B-amc,Virtual Best,7,0.050847
+track5B-amc,Virtual Best,8,0.052804
+track5B-amc,Virtual Best,9,0.057258
+track5B-amc,Virtual Best,10,0.073217
+track5B-amc,Virtual Best,11,0.08258
+track5B-amc,Virtual Best,12,0.089298
+track5B-amc,Virtual Best,13,0.105654
+track5B-amc,Virtual Best,14,0.11992
+track5B-amc,Virtual Best,15,0.207876
+track5B-amc,Virtual Best,16,0.254772
+track5B-amc,Virtual Best,17,0.330174
+track5B-amc,Virtual Best,18,0.49198
+track5B-amc,Virtual Best,19,0.583049
+track5B-amc,Virtual Best,20,0.585786
+track5B-amc,Virtual Best,21,0.849366
+track5B-amc,Virtual Best,22,0.991437
+track5B-amc,Virtual Best,23,1.04916
+track5B-amc,Virtual Best,24,1.42507
+track5B-amc,Virtual Best,25,1.43271
+track5B-amc,Virtual Best,26,1.44335
+track5B-amc,Virtual Best,27,1.53869
+track5B-amc,Virtual Best,28,1.5973
+track5B-amc,Virtual Best,29,1.66625
+track5B-amc,Virtual Best,30,1.67693
+track5B-amc,Virtual Best,31,1.90614
+track5B-amc,Virtual Best,32,1.93284
+track5B-amc,Virtual Best,33,1.9783
+track5B-amc,Virtual Best,34,3.27628
+track5B-amc,Virtual Best,35,3.88893
+track5B-amc,Virtual Best,36,4.066
+track5B-amc,Virtual Best,37,5.06287
+track5B-amc,Virtual Best,38,6.54693
+track5B-amc,Virtual Best,39,39.5295
+track5B-amc,Virtual Best,40,53.6543
+track5B-amc,Virtual Best,41,89.8179
+track5B-amc,Virtual Best,42,120.493
+track5B-amc,Virtual Best,43,132.011
+track5B-amc,Virtual Best,44,179.607
+track5B-amc,Virtual Best,45,217.523
+track5B-amc,Virtual Best,46,690.515
+track5B-amc,Virtual Best,47,695.515
+track5B-amc,Virtual Best,48,1351.13
+track5B-amc,Virtual Best,49,2082.85
+track5B-amc,Virtual Best,50,2998.91

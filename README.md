@@ -186,3 +186,7 @@ shared flags (`-d`, `-t`) work here.
 ./extract_results.py . -o results.db
 ./make_report.sh
 ```
+
+`tmp/` is committed, not ignored: `.github/workflows/pages.yml` publishes it to GitHub
+Pages on every push to `main`, with `tmp/report.html` as the site's `index.html`. So
+regenerate and commit `tmp/` for the published page to change.
